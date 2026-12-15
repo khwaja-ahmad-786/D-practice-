@@ -1,2 +1,2 @@
 # D-practice-
-This is GitHub practice 
+This is GitHub practice.
